@@ -1,0 +1,2 @@
+### Data Set Splitting: Training, Testing, Validation
+This article gives an overview of the topic: [what-are-training-validation-and-test-data-sets-in-machine-learning](https://medium.com/datadriveninvestor/what-are-training-validation-and-test-data-sets-in-machine-learning-d1dd1ab09bae)
